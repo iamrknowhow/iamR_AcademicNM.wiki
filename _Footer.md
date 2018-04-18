@@ -1,0 +1,1 @@
+![iamR Logo](https://github.com/iamrknowhow/iamR_AcademicNM/blob/icons/Logo_iamR.png?raw=true)
